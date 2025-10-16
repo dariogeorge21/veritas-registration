@@ -1,6 +1,7 @@
 import { RegistrationForm } from './components/RegistrationForm';
 import { ParticleBackground } from './components/ParticleBackground';
-import { Cross, Sparkles } from 'lucide-react';
+import { Cross, Sparkles, Users } from 'lucide-react';
+import Link from 'next/link';
 
 export default function Home() {
   return (
@@ -50,6 +51,17 @@ export default function Home() {
         </div>
 
         <footer className="py-6 px-4 text-center">
+          <div className="flex items-center justify-center gap-4 mb-4">
+            <Link
+              href="/registration-details"
+              className="inline-flex items-center justify-center gap-2 bg-divine-gold-dark hover:bg-divine-gold text-white font-semibold py-2 px-4 rounded-lg transition-all duration-300 transform hover:scale-105"
+              title="View registration details"
+            >
+              <Users className="w-5 h-5" />
+              <span className="hidden sm:inline">View Registrations</span>
+              <span className="sm:hidden">Registrations</span>
+            </Link>
+          </div>
           <p className="text-white/80 text-sm md:text-base">
             For more information, contact <br />Ashish: +91 89217 49318 <br /> Anto: +91 62825 86348
           </p>
