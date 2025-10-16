@@ -71,23 +71,23 @@ export function RegistrationForm() {
 
   if (submitSuccess) {
     return (
-      <div className="w-full max-w-2xl mx-auto p-8 bg-white/95 backdrop-blur-sm rounded-2xl shadow-2xl border-2 border-divine-gold animate-fade-in">
+      <div className="w-full max-w-2xl mx-auto p-8 bg-white/95 backdrop-blur-sm rounded-2xl shadow-2xl border-2 border-divine-gold-dark animate-fade-in">
         <div className="text-center space-y-6">
           <div className="flex justify-center">
             <CheckCircle2 className="w-24 h-24 text-green-500 animate-float" />
           </div>
-          <h2 className="text-4xl font-bold text-divine-gold">
+          <h2 className="text-4xl font-bold text-divine-gold-dark">
             Registration Successful!
           </h2>
           <p className="text-xl text-gray-700">
             Thank you for registering for Veritas. We look forward to seeing you at the event!
           </p>
-          <p className="text-lg text-divine-blue">
+          <p className="text-lg text-divine-blue-dark">
             You will receive a confirmation email shortly.
           </p>
           <Button
             onClick={() => setSubmitSuccess(false)}
-            className="mt-6 bg-gradient-to-r from-divine-gold to-divine-gold-light hover:from-divine-gold-dark hover:to-divine-gold text-white font-semibold px-8 py-6 text-lg"
+            className="mt-6 bg-gradient-to-r from-divine-gold-dark to-divine-gold-light hover:from-divine-gold-dark hover:to-divine-gold text-white font-semibold px-8 py-6 text-lg"
           >
             Register Another Person
           </Button>
@@ -97,12 +97,12 @@ export function RegistrationForm() {
   }
 
   return (
-    <div className="w-full max-w-2xl mx-auto p-8 bg-white/95 backdrop-blur-sm rounded-2xl shadow-2xl border-2 border-divine-gold/30 animate-fade-in">
+    <div className="w-full max-w-2xl mx-auto p-8 bg-white/95 backdrop-blur-sm rounded-2xl shadow-2xl border-2 border-divine-gold-dark/30 animate-fade-in">
       <div className="text-center mb-8">
         <div className="flex justify-center mb-4">
-          <Sparkles className="w-12 h-12 text-divine-gold animate-glow" />
+          <Sparkles className="w-12 h-12 text-divine-gold-dark animate-glow" />
         </div>
-        <h2 className="text-4xl font-bold text-divine-gold mb-2">
+        <h2 className="text-4xl font-bold text-divine-gold-dark mb-2">
           Veritas Registration
         </h2>
         <p className="text-divine-blue-dark text-lg">
@@ -118,7 +118,7 @@ export function RegistrationForm() {
           <Input
             id="name"
             {...register('name')}
-            className="border-divine-blue/30 focus:border-divine-gold focus:ring-divine-gold"
+            className="border-divine-blue-dark/30 focus:border-divine-gold-dark focus:ring-divine-gold-dark"
             placeholder="Enter your full name"
             aria-invalid={errors.name ? 'true' : 'false'}
             aria-describedby={errors.name ? 'name-error' : undefined}
@@ -138,7 +138,7 @@ export function RegistrationForm() {
             id="email"
             type="email"
             {...register('email')}
-            className="border-divine-blue/30 focus:border-divine-gold focus:ring-divine-gold"
+            className="border-divine-blue-dark/30 focus:border-divine-gold-dark focus:ring-divine-gold-dark"
             placeholder="your.email@example.com"
             aria-invalid={errors.email ? 'true' : 'false'}
             aria-describedby={errors.email ? 'email-error' : undefined}
@@ -158,7 +158,7 @@ export function RegistrationForm() {
             id="phone_number"
             type="tel"
             {...register('phone_number')}
-            className="border-divine-blue/30 focus:border-divine-gold focus:ring-divine-gold"
+            className="border-divine-blue-dark/30 focus:border-divine-gold-dark focus:ring-divine-gold-dark"
             placeholder="9876543210"
             maxLength={10}
             aria-invalid={errors.phone_number ? 'true' : 'false'}
@@ -178,7 +178,7 @@ export function RegistrationForm() {
           <Input
             id="college"
             {...register('college')}
-            className="border-divine-blue/30 focus:border-divine-gold focus:ring-divine-gold"
+            className="border-divine-blue-dark/30 focus:border-divine-gold-dark focus:ring-divine-gold-dark"
             placeholder="Enter your college name"
             aria-invalid={errors.college ? 'true' : 'false'}
             aria-describedby={errors.college ? 'college-error' : undefined}
@@ -200,7 +200,7 @@ export function RegistrationForm() {
           >
             <SelectTrigger
               id="college_type"
-              className="border-divine-blue/30 focus:border-divine-gold focus:ring-divine-gold"
+              className="border-divine-blue-dark/30 focus:border-divine-gold-dark focus:ring-divine-gold-dark"
               aria-invalid={errors.college_type ? 'true' : 'false'}
               aria-describedby={errors.college_type ? 'college-type-error' : undefined}
             >
@@ -229,7 +229,7 @@ export function RegistrationForm() {
           <Input
             id="parish_name"
             {...register('parish_name')}
-            className="border-divine-blue/30 focus:border-divine-gold focus:ring-divine-gold"
+            className="border-divine-blue-dark/30 focus:border-divine-gold-dark focus:ring-divine-gold-dark"
             placeholder="Enter your parish name"
             aria-invalid={errors.parish_name ? 'true' : 'false'}
             aria-describedby={errors.parish_name ? 'parish-error' : undefined}
@@ -248,7 +248,7 @@ export function RegistrationForm() {
           <Input
             id="home"
             {...register('home')}
-            className="border-divine-blue/30 focus:border-divine-gold focus:ring-divine-gold"
+            className="border-divine-blue-dark/30 focus:border-divine-gold-dark focus:ring-divine-gold-dark"
             placeholder="Where do you live?"
             aria-invalid={errors.home ? 'true' : 'false'}
             aria-describedby={errors.home ? 'home-error' : undefined}
@@ -273,7 +273,7 @@ export function RegistrationForm() {
               <RadioGroupItem
                 value="Paid"
                 id="paid"
-                className="border-divine-blue text-divine-gold"
+                className="border-divine-blue text-divine-gold-dark"
               />
               <Label
                 htmlFor="paid"
@@ -286,7 +286,7 @@ export function RegistrationForm() {
               <RadioGroupItem
                 value="Unpaid"
                 id="unpaid"
-                className="border-divine-blue text-divine-gold"
+                className="border-divine-blue text-divine-gold-dark"
               />
               <Label
                 htmlFor="unpaid"
@@ -313,7 +313,7 @@ export function RegistrationForm() {
         <Button
           type="submit"
           disabled={isSubmitting}
-          className="w-full bg-gradient-to-r from-divine-gold to-divine-gold-light hover:from-divine-gold-dark hover:to-divine-gold text-white font-semibold py-6 text-lg transition-all duration-300 transform hover:scale-105"
+          className="w-full bg-gradient-to-r from-divine-gold-dark to-divine-gold-light hover:from-divine-gold-dark hover:to-divine-gold text-white font-semibold py-6 text-lg transition-all duration-300 transform hover:scale-105"
         >
           {isSubmitting ? (
             <>

@@ -8,14 +8,14 @@ export default function Home() {
       <div
         className="absolute inset-0 z-0"
         style={{
-          backgroundImage: `linear-gradient(135deg, #87CEEB 0%, #4A90E2 50%, #F4C430 100%)`,
+          backgroundImage: `linear-gradient(135deg, #1e3a8a 0%, #1e40af 25%, #1f2937 75%, #000000 100%)`,
         }}
       />
 
       <div
         className="absolute inset-0 z-0 opacity-10"
         style={{
-          backgroundImage: `url('https://images.pexels.com/photos/6076885/pexels-photo-6076885.jpeg?auto=compress&cs=tinysrgb&w=1920')`,
+          backgroundImage: `url('https://www.shutterstock.com/shutterstock/videos/3795512811/thumb/1.jpg?ip=x480')`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundRepeat: 'no-repeat',
