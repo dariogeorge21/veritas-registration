@@ -1,0 +1,63 @@
+import { RegistrationForm } from './components/RegistrationForm';
+import { ParticleBackground } from './components/ParticleBackground';
+import { Cross, Sparkles } from 'lucide-react';
+
+export default function Home() {
+  return (
+    <main className="min-h-screen relative overflow-hidden">
+      <div
+        className="absolute inset-0 z-0"
+        style={{
+          backgroundImage: `linear-gradient(135deg, #87CEEB 0%, #4A90E2 50%, #F4C430 100%)`,
+        }}
+      />
+
+      <div
+        className="absolute inset-0 z-0 opacity-10"
+        style={{
+          backgroundImage: `url('https://images.pexels.com/photos/6076885/pexels-photo-6076885.jpeg?auto=compress&cs=tinysrgb&w=1920')`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundRepeat: 'no-repeat',
+        }}
+      />
+
+      <ParticleBackground />
+
+      <div className="relative z-10 min-h-screen flex flex-col">
+        <header className="pt-8 pb-4 px-4 text-center">
+          <div className="flex items-center justify-center gap-3 mb-4">
+            <Cross className="w-10 h-10 text-divine-gold animate-glow" />
+            <h1 className="text-5xl md:text-7xl font-bold text-white drop-shadow-lg">
+              Veritas
+            </h1>
+            <Cross className="w-10 h-10 text-divine-gold animate-glow" />
+          </div>
+          <p className="text-xl md:text-2xl text-white/95 font-semibold drop-shadow-md">
+            Jesus Youth Pala - Seeking Truth, Living Faith
+          </p>
+          <div className="flex items-center justify-center gap-2 mt-3">
+            <Sparkles className="w-5 h-5 text-divine-gold animate-glow" />
+            <p className="text-lg text-white/90 italic">
+              &quot;I am the way, the truth, and the life&quot; - John 14:6
+            </p>
+            <Sparkles className="w-5 h-5 text-divine-gold animate-glow" />
+          </div>
+        </header>
+
+        <div className="flex-1 flex items-center justify-center px-4 py-8 md:py-12">
+          <RegistrationForm />
+        </div>
+
+        <footer className="py-6 px-4 text-center">
+          <p className="text-white/80 text-sm md:text-base">
+            For more information, contact Jesus Youth Pala
+          </p>
+          <p className="text-white/60 text-xs md:text-sm mt-2">
+            May God bless you abundantly
+          </p>
+        </footer>
+      </div>
+    </main>
+  );
+}
