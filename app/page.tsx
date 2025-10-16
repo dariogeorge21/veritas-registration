@@ -51,7 +51,7 @@ export default function Home() {
 
         <footer className="py-6 px-4 text-center">
           <p className="text-white/80 text-sm md:text-base">
-            For more information, contact Jesus Youth Pala
+            For more information, contact <br />Ashish: +91 89217 49318 <br /> Anto: +91 62825 86348
           </p>
           <p className="text-white/60 text-xs md:text-sm mt-2">
             May God bless you abundantly
